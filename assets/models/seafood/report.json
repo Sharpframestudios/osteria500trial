@@ -1,0 +1,166 @@
+{
+  "source": "osteria-handoff/assets/cutouts/seafood-linguine-pan.png",
+  "generatedBy": "scripts/models/seafood.mjs",
+  "cameraFit": {
+    "width": 1536,
+    "height": 1024,
+    "distance": 1,
+    "elevationDeg": 45.734,
+    "focalPx": 3694.9,
+    "fovDeg": 15.7785,
+    "target": [
+      0.0004,
+      0.03079,
+      0
+    ],
+    "rollDeg": 2.024,
+    "rmsPx": 1.37,
+    "assumption": "camera distance fixed at 1.0 m (not recoverable from one image); rim outer \u00d8 fixed at 0.26 m"
+  },
+  "measured": {
+    "rimOuterRadius": 0.13,
+    "rimTopY": 0.0841,
+    "boardRadius": 0.14,
+    "panContactRadius": 0.1052,
+    "boardThickness": 0.0109
+  },
+  "handleTipX": -0.1921,
+  "palette": {
+    "note": "sRGB medians of hand-picked regions of the cutout (lit colours, not albedo)",
+    "pasta": "#f69a0f",
+    "sauce": "#f67c03",
+    "musselShell": "#4d250f",
+    "clamShell": "#f0b97d",
+    "clamMeat": "#eb9b49",
+    "prawn": "#f47b03",
+    "calamari": "#a44907",
+    "tomato": "#f2422f",
+    "parsley": "#475e03",
+    "alu": "#9c8678",
+    "aluInner": "#d58144",
+    "handle": "#c8c5c3",
+    "board": "#e6a86c",
+    "boardEdge": "#93613a"
+  },
+  "textures": {
+    "bytes": {
+      "panAlbedo": 18354,
+      "panOrm": 18646,
+      "aluNormal": 45122,
+      "shellAtlas": 18196,
+      "shellNormal": 14292,
+      "shellData": 7224,
+      "leaf": 4116
+    },
+    "totalKB": 123,
+    "provenance": "all procedural (seeded noise), palette chosen against the photo"
+  },
+  "bake": {
+    "low": {
+      "bytes": 100256,
+      "strands": 102,
+      "points": 362,
+      "items": 21,
+      "relief": true,
+      "parsleySheetTriangles": 1776
+    },
+    "medium": {
+      "bytes": 124184,
+      "strands": 194,
+      "points": 825,
+      "items": 21,
+      "relief": true,
+      "parsleySheetTriangles": 3908
+    },
+    "high": {
+      "bytes": 166774,
+      "strands": 416,
+      "points": 2023,
+      "items": 21,
+      "relief": true,
+      "parsleySheetTriangles": 7280
+    }
+  },
+  "photoProjection": {
+    "K": [
+      0.88,
+      0.93,
+      0.93
+    ],
+    "crop": {
+      "x0": 280,
+      "y0": 88,
+      "w": 1040,
+      "h": 664,
+      "photoFile": "photo-food.webp",
+      "maskFile": "photo-mask.webp"
+    },
+    "qualities": {
+      "low": {
+        "bytes": 23643,
+        "vertices": 10943,
+        "photoWeighted": 2520,
+        "meanW": 0.23
+      },
+      "medium": {
+        "bytes": 48072,
+        "vertices": 24376,
+        "photoWeighted": 4836,
+        "meanW": 0.197
+      },
+      "high": {
+        "bytes": 93547,
+        "vertices": 51367,
+        "photoWeighted": 9487,
+        "meanW": 0.184
+      }
+    }
+  },
+  "photoMatch": {
+    "note": "measured over the photo food mask through the fitted camera (1536\u00d71024), CIELAB; local contrast = mean 9\u00d79 luminance std",
+    "photo": {
+      "L": 52.3,
+      "C": 53.3,
+      "localContrast": 0.0924
+    },
+    "photoLikeLight": {
+      "L": 49.7,
+      "C": 52.4,
+      "dEmean": 15.4,
+      "dEmedian": 9.7,
+      "contrastRatio": 0.89
+    },
+    "studioLight": {
+      "L": 49.6,
+      "C": 55.6,
+      "dEmean": 17.0,
+      "dEmedian": 12.7,
+      "contrastRatio": 0.81
+    },
+    "siteKitchenLight": {
+      "L": 41.2,
+      "C": 52.0,
+      "dEmean": 22.2,
+      "dEmedian": 19.0,
+      "contrastRatio": 0.75,
+      "note": "the site key is a low back-left sun: darker for every dish by design"
+    },
+    "projectionOff": {
+      "L": 48.8,
+      "C": 52.0,
+      "dEmean": 25.0,
+      "dEmedian": 19.4
+    }
+  },
+  "triangles": {
+    "low": 21604,
+    "medium": 51182,
+    "high": 107458,
+    "budget": {
+      "low": 25000,
+      "medium": 60000,
+      "high": 120000
+    }
+  },
+  "textureBytesTotal": 1145442
+}

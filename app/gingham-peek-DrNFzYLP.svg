@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250" preserveAspectRatio="none">
+  <!-- Osteria 500, /catering/: decorative gingham drawn in SVG (assets-src/pages/catering/make-gingham.mjs). -->
+  <defs>
+    <pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-20) translate(2 8)">
+      <rect width="48" height="48" fill="#f6f5f0"/>
+      <rect width="24" height="48" fill="#7896d0"/>
+      <rect width="48" height="24" fill="#7896d0"/>
+      <rect width="24" height="24" fill="#21479c"/>
+      <path d="M0 2.0H48M0 6.0H48M0 10.0H48M0 14.0H48M0 18.0H48M0 22.0H48M0 26.0H48M0 30.0H48M0 34.0H48M0 38.0H48M0 42.0H48M0 46.0H48" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.9"/>
+      <path d="M2.0 0V48M6.0 0V48M10.0 0V48M14.0 0V48M18.0 0V48M22.0 0V48M26.0 0V48M30.0 0V48M34.0 0V48M38.0 0V48M42.0 0V48M46.0 0V48" stroke="#0b2a6a" stroke-opacity="0.11" stroke-width="0.8"/>
+    </pattern>
+    <filter id="cloth" x="-90" y="-90" width="480" height="430" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.009" numOctaves="1" seed="12" result="t"/>
+      <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.2 0 0 0 -0.6" result="h"/>
+      <feGaussianBlur in="h" stdDeviation="6" result="hb"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="56" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feDiffuseLighting in="hb" surfaceScale="24" diffuseConstant="1.5" lighting-color="#ffffff" result="light">
+        <feDistantLight azimuth="230" elevation="40"/>
+      </feDiffuseLighting>
+      <feComposite in="d" in2="light" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="lit"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" result="fine"/>
+      <feColorMatrix in="fine" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.2 0" result="fineA"/>
+      <feComposite in="fineA" in2="lit" operator="atop"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="rim" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <clipPath id="edge"><path d="M-4 18 C 60 4, 140 26, 204 76 C 250 112, 290 150, 286 182 C 282 214, 236 226, 176 232 C 110 238, 40 246, -4 250 Z"/></clipPath>
+  </defs>
+  <path d="M-4 18 C 60 4, 140 26, 204 76 C 250 112, 290 150, 286 182 C 282 214, 236 226, 176 232 C 110 238, 40 246, -4 250 Z" transform="translate(6 -4)" fill="#2a1d10" fill-opacity="0.3" filter="url(#shadow)"/>
+  <g clip-path="url(#edge)">
+    <rect x="-90" y="-90" width="480" height="430" fill="url(#g)" filter="url(#cloth)"/>
+    <g filter="url(#soft)">
+      <path d="M-20 100 C 60 130, 130 180, 180 260" stroke="#0e1d45" stroke-opacity="0.38" stroke-width="16" fill="none" stroke-linecap="round"/>
+      <path d="M30 30 C 80 50, 120 80, 150 110" stroke="#0e1d45" stroke-opacity="0.2" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M-20 80 C 64 108, 136 158, 196 250" stroke="#ffffff" stroke-opacity="0.3" stroke-width="12" fill="none" stroke-linecap="round"/>
+    </g>
+    <path d="M-4 18 C 60 4, 140 26, 204 76 C 250 112, 290 150, 286 182 C 282 214, 236 226, 176 232 C 110 238, 40 246, -4 250" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" fill="none" filter="url(#rim)"/>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "generatedBy": "scripts/walnut/build-walnut-textures.mjs",
+  "licence": "CC0 1.0 (Poly Haven): see assets-src/cc0/LICENSE.txt",
+  "sources": {
+    "veneer": "assets-src/cc0/black_walnut_veneer_02/*_4k.jpg (1 m x 1 m scan, 4096 px)",
+    "hdri": "assets-src/cc0/wooden_studio_01/wooden_studio_01_1k.hdr"
+  },
+  "scale": "one texture tile = 1 m of real wood (the scan size); the shader maps it at 1.2 world units per metre",
+  "files": {
+    "walnut-albedo-4096.webp": {
+      "bytes": 1375274,
+      "sha256_16": "639e86e0b09fb7dc",
+      "size": 4096,
+      "colorSpace": "srgb",
+      "encoding": "webp lossy q86"
+    },
+    "walnut-albedo-2048.webp": {
+      "bytes": 545892,
+      "sha256_16": "6bc020c8ff5a97cc",
+      "size": 2048,
+      "colorSpace": "srgb",
+      "encoding": "webp lossy q90"
+    },
+    "walnut-albedo-1024.webp": {
+      "bytes": 126462,
+      "sha256_16": "022f2ede370ee76a",
+      "size": 1024,
+      "colorSpace": "srgb",
+      "encoding": "webp lossy q90"
+    },
+    "walnut-nrr-1024.webp": {
+      "bytes": 1518428,
+      "sha256_16": "aab80e090f767d6a",
+      "size": 1024,
+      "colorSpace": "linear",
+      "encoding": "webp lossless",
+      "channels": "R,G = 0.5 + 2*normal.xy (GL), B = roughness"
+    },
+    "walnut-nrr-512.webp": {
+      "bytes": 346598,
+      "sha256_16": "5384f7c66a357cb2",
+      "size": 512,
+      "colorSpace": "linear",
+      "encoding": "webp lossless",
+      "channels": "R,G = 0.5 + 2*normal.xy (GL), B = roughness"
+    },
+    "wooden-studio-01-512.hdr": {
+      "bytes": 524337,
+      "sha256_16": "ae107c6dcc854a9a",
+      "size": [
+        512,
+        256
+      ],
+      "encoding": "flat RGBE",
+      "sourceMeanRGB": [
+        0.5218,
+        0.6089,
+        0.8111
+      ],
+      "whiteBalance": [
+        1.1594,
+        0.8942,
+        0.5519
+      ]
+    }
+  }
+}

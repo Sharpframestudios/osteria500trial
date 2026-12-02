@@ -1,0 +1,118 @@
+{
+ "generated": "scripts/models/pizza.mjs",
+ "source": "osteria-handoff/assets/cutouts/pizza-margherita.png",
+ "camera": {
+  "fittedTo": "plate rim (alpha contour, 4 hand-picked arcs)",
+  "elevationDeg": 42.51,
+  "rollDeg": 0.487,
+  "focalPx": 2915.6,
+  "principal": [
+   722.7,
+   475.2
+  ],
+  "rmsPx": 1.34,
+  "assumedDistanceInPlateRadii": 4.24
+ },
+ "profileFit": {
+  "perAngleResidualPx": {
+   "sauceEdge": 1.49,
+   "silhouette": 0.82
+  },
+  "samples": 180
+ },
+ "scaleToMetres": 0.9375,
+ "palette": {
+  "dough": "#e2c9a9",
+  "toast": "#ecb179",
+  "toastDark": "#854023",
+  "char": "#25120e",
+  "sauce": "#cb2811",
+  "cheese": "#ebc8a0",
+  "flour": "#dfdbd1",
+  "under": "#ddc4a3",
+  "underBrown": "#e7bd91"
+ },
+ "photoCoverage": {
+  "seenDirectly": {
+   "top": 0.968,
+   "innerFlank": 0.639,
+   "shoulder": 0.529,
+   "heel": 0.074,
+   "underside": 0
+  },
+  "includingMirroredTop": {
+   "top": 1,
+   "innerFlank": 0.639,
+   "shoulder": 0.529,
+   "heel": 0.074,
+   "underside": 0
+  }
+ },
+ "procedural": {
+  "spots": 877
+ },
+ "basil": {
+  "leaves": [
+   {
+    "centre": [
+     0.0133,
+     -0.0512
+    ],
+    "areaCm2": 10.8,
+    "maxRadiusMm": 24
+   },
+   {
+    "centre": [
+     -0.0493,
+     -0.0317
+    ],
+    "areaCm2": 7.5,
+    "maxRadiusMm": 21.7
+   },
+   {
+    "centre": [
+     -0.0012,
+     -0.0907
+    ],
+    "areaCm2": 1.4,
+    "maxRadiusMm": 11.3
+   }
+  ],
+  "inpaintedTexels": 47696,
+  "triangles": {
+   "low": 720,
+   "medium": 2160,
+   "high": 4704
+  }
+ },
+ "bins": {
+  "low": {
+   "bodyVertices": 5395,
+   "bodyTriangles": 10656,
+   "leafTriangles": 720
+  },
+  "medium": {
+   "bodyVertices": 15612,
+   "bodyTriangles": 31000,
+   "leafTriangles": 2160
+  },
+  "high": {
+   "bodyVertices": 38258,
+   "bodyTriangles": 76224,
+   "leafTriangles": 4704
+  }
+ },
+ "bytes": {
+  "body-albedo-2048.webp": 363562,
+  "body-albedo-1024.webp": 143930,
+  "body-normal-2048.webp": 299352,
+  "body-normal-1024.webp": 126822,
+  "body-orm-1024.webp": 46516,
+  "basil-albedo-512.webp": 25084,
+  "basil-normal-512.webp": 19538,
+  "pizza-low.bin": 69528,
+  "pizza-medium.bin": 198296,
+  "pizza-high.bin": 470648
+ },
+ "texturesTotalBytes": 1024804
+}

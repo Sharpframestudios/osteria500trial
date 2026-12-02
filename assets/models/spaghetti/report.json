@@ -1,0 +1,523 @@
+{
+  "source": "osteria-handoff/assets/cutouts/spaghetti-blue-ceramic.png",
+  "camera": {
+    "assumedDistanceM": 0.9,
+    "fitted": {
+      "cx": 729.02,
+      "cy": 499.49,
+      "f": 3949.3,
+      "elevationDeg": 49.046,
+      "rollDeg": 1.196
+    },
+    "silhouetteRmsMm": 0.521,
+    "image": [
+      1448,
+      1086
+    ]
+  },
+  "plate": {
+    "diameterM": 0.3,
+    "topDevelopedLengthM": 0.16021,
+    "photoInnerRadiusM": 0.0818,
+    "polarTexture": [
+      4096,
+      768
+    ]
+  },
+  "motifReconstruction": [
+    {
+      "stage": "rim",
+      "texels": 3790,
+      "widthDeg": 20.7,
+      "sources": [
+        {
+          "mode": "mirror",
+          "deg": 153.98,
+          "err": 3485,
+          "texels": 3790
+        }
+      ],
+      "unresolved": 0
+    },
+    {
+      "stage": "rim",
+      "texels": 70491,
+      "widthDeg": 50.8,
+      "sources": [
+        {
+          "mode": "shift",
+          "deg": 79.45,
+          "err": 10086.8,
+          "texels": 70491
+        }
+      ],
+      "unresolved": 0
+    },
+    {
+      "stage": "rim",
+      "texels": 1801,
+      "widthDeg": 12.1,
+      "sources": [
+        {
+          "mode": "mirror",
+          "deg": 60.73,
+          "err": 4312.1,
+          "texels": 1801
+        }
+      ],
+      "unresolved": 0
+    },
+    {
+      "stage": "rim",
+      "texels": 832,
+      "widthDeg": 3.1,
+      "sources": [
+        {
+          "mode": "mirror",
+          "deg": 224.47,
+          "err": 2218.2,
+          "texels": 832
+        }
+      ],
+      "unresolved": 0
+    },
+    {
+      "stage": "inner",
+      "method": "radial reflection about the hidden run",
+      "texels": 107880
+    }
+  ],
+  "palette": {
+    "cream": "#f0e3cf",
+    "pasta": "#fbac42",
+    "sauce": "#c61a02",
+    "tomato": "#da1a01",
+    "cheese": "#fcf7e7",
+    "basil": "#586d10",
+    "blue": "#0f2d52",
+    "edge": "#e1843b"
+  },
+  "paletteSamples": {
+    "pasta": 4180,
+    "sauce": 11007,
+    "tomato": 1076,
+    "cheese": 385,
+    "basil": 13026,
+    "blue": 52904,
+    "edge": 10636
+  },
+  "leaf": {
+    "lengthM": 0.1132,
+    "base": [
+      -0.0059,
+      0.064,
+      -0.0219
+    ],
+    "tip": [
+      0.0894,
+      0.046,
+      0.0363
+    ],
+    "halfWidths": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0.01061,
+        0.00179
+      ],
+      [
+        0.01112,
+        0.01601
+      ],
+      [
+        0.01313,
+        0.01787
+      ],
+      [
+        0.01451,
+        0.0186
+      ],
+      [
+        0.01628,
+        0.01965
+      ],
+      [
+        0.01768,
+        0.02081
+      ],
+      [
+        0.02103,
+        0.02148
+      ],
+      [
+        0.02182,
+        0.02137
+      ],
+      [
+        0.02221,
+        0.02191
+      ],
+      [
+        0.02311,
+        0.02258
+      ],
+      [
+        0.02094,
+        0.02205
+      ],
+      [
+        0.02055,
+        0.0225
+      ],
+      [
+        0.02046,
+        0.02303
+      ],
+      [
+        0.01931,
+        0.02102
+      ],
+      [
+        0.01875,
+        0.02103
+      ],
+      [
+        0.01831,
+        0.02147
+      ],
+      [
+        0.01796,
+        0.02161
+      ],
+      [
+        0.0155,
+        0.02023
+      ],
+      [
+        0.01446,
+        0.0204
+      ],
+      [
+        0.01402,
+        0.01991
+      ],
+      [
+        0.01318,
+        0.01894
+      ],
+      [
+        0.01004,
+        0.01887
+      ],
+      [
+        0.00807,
+        0.01705
+      ],
+      [
+        0.00627,
+        0.01682
+      ],
+      [
+        0.00419,
+        0.01428
+      ],
+      [
+        0.00285,
+        0.01338
+      ],
+      [
+        0.00088,
+        0.01225
+      ],
+      [
+        0.00023,
+        0.00928
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0.00024,
+        0.00407
+      ],
+      [
+        0.00091,
+        0.00159
+      ]
+    ],
+    "imageBase": [
+      705.8,
+      356.7
+    ],
+    "imageTip": [
+      1131.8,
+      614.3
+    ]
+  },
+  "layout": {
+    "nestCenter": [
+      0.0014,
+      0.03,
+      -0.007
+    ],
+    "cheese": [
+      0.0385,
+      0.056,
+      -0.0545
+    ],
+    "tomatoWhole": [
+      0.0269,
+      0.03,
+      0.0472
+    ],
+    "tomatoHalfL": [
+      -0.0553,
+      0.044,
+      -0.052
+    ],
+    "tomatoHalfR": [
+      0.0744,
+      0.044,
+      -0.0276
+    ],
+    "basilBits": [
+      [
+        -0.0184,
+        0.06,
+        -0.0135
+      ],
+      [
+        0.0041,
+        0.05,
+        0.0457
+      ],
+      [
+        -0.0387,
+        0.058,
+        -0.0116
+      ],
+      [
+        0.0203,
+        0.054,
+        0.0292
+      ]
+    ]
+  },
+  "textureBytes": {
+    "basil-normal-512.webp": 18722,
+    "basil-top-512.webp": 22730,
+    "crackle-512.webp": 31018,
+    "food-photo.webp": 105368,
+    "food-relief.webp": 55690,
+    "plate-top-2048.webp": 107030,
+    "plate-top-4096.webp": 238542
+  },
+  "textureBytesTotal": 579100,
+  "food": {
+    "version": 2,
+    "source": "osteria-handoff/assets/cutouts/spaghetti-blue-ceramic.png",
+    "photo": {
+      "rect": [
+        323,
+        149,
+        834,
+        655
+      ],
+      "file": "food-photo.webp",
+      "relief": "food-relief.webp"
+    },
+    "nest": {
+      "cx": -0.00149,
+      "cz": -0.00738,
+      "R0": 0.0783,
+      "a": [
+        -0.00012,
+        -0.00521,
+        0.03452,
+        0.02648,
+        -0.02965,
+        0.02157,
+        0.00075,
+        0.02278
+      ],
+      "H0": 0.05491,
+      "hc": 0.00701,
+      "hs": 0.00318,
+      "pw": 0.77339,
+      "silhouetteIoU": 0.968
+    },
+    "cheese": {
+      "c": [
+        0.03808,
+        0.06588,
+        -0.04773
+      ],
+      "r": [
+        0.03276,
+        0.01781,
+        0.02124,
+        0.02772
+      ],
+      "yaw": 0.3173,
+      "sink": 0.1807,
+      "silhouetteError": 0.031
+    },
+    "tomatoes": [
+      {
+        "name": "tomato-whole",
+        "kind": "whole",
+        "c": [
+          0.02611,
+          0.04451,
+          0.06186
+        ],
+        "r": [
+          0.01398,
+          0.01239,
+          0.01298
+        ],
+        "yaw": 0.08,
+        "silhouetteError": 0.1107
+      },
+      {
+        "name": "tomato-roast-back",
+        "kind": "roast",
+        "c": [
+          -0.04962,
+          0.05182,
+          -0.04616
+        ],
+        "r": [
+          0.01161,
+          0.00351,
+          0.00702
+        ],
+        "yaw": 0.1571,
+        "silhouetteError": 0.193
+      },
+      {
+        "name": "tomato-roast-left",
+        "kind": "roast",
+        "c": [
+          -0.07044,
+          0.05118,
+          -0.01263
+        ],
+        "r": [
+          0.00498,
+          0.00249,
+          0.01362
+        ],
+        "yaw": 0.1897,
+        "silhouetteError": 0.1789
+      },
+      {
+        "name": "tomato-roast-right",
+        "kind": "roast",
+        "c": [
+          0.07519,
+          0.03612,
+          -0.02843
+        ],
+        "r": [
+          0.00957,
+          0.00479,
+          0.02267
+        ],
+        "yaw": 0.2426,
+        "silhouetteError": 0.0562
+      }
+    ],
+    "leaf": {
+      "base": [
+        -0.0059,
+        0.0682,
+        -0.018
+      ],
+      "tip": [
+        0.0903,
+        0.0392,
+        0.0307
+      ],
+      "scale": 0.9864
+    },
+    "palette": {
+      "pasta": "#ee7c10",
+      "pastaSide": "#c94b02",
+      "sauce": "#e33103",
+      "sauceDeep": "#751901",
+      "cheese": "#fae5c8",
+      "tomato": "#c01702"
+    },
+    "strands": {
+      "traced": 154,
+      "tracedPx": 8243
+    },
+    "bake": {
+      "low": {
+        "bytes": 108852,
+        "strands": 112,
+        "traced": 64,
+        "coilsAndSpills": 5,
+        "hiddenFill": 43,
+        "strandLengthM": 2.79,
+        "partTriangles": 5156,
+        "strandTriangles": 11760,
+        "ms.envelope": 32,
+        "ms.strands": 22,
+        "ms.coils": 18,
+        "ms.garnish": 37,
+        "ms.zbuffer": 48,
+        "ms.weights": 19,
+        "ms.edge": 3,
+        "ms.hidden": 2,
+        "ms": 195
+      },
+      "medium": {
+        "bytes": 282784,
+        "strands": 212,
+        "traced": 124,
+        "coilsAndSpills": 7,
+        "hiddenFill": 81,
+        "strandLengthM": 3.59,
+        "partTriangles": 14300,
+        "strandTriangles": 28360,
+        "ms.envelope": 19,
+        "ms.strands": 21,
+        "ms.coils": 14,
+        "ms.garnish": 55,
+        "ms.zbuffer": 56,
+        "ms.weights": 51,
+        "ms.edge": 4,
+        "ms.hidden": 2,
+        "ms": 232
+      },
+      "high": {
+        "bytes": 568580,
+        "strands": 220,
+        "traced": 124,
+        "coilsAndSpills": 10,
+        "hiddenFill": 86,
+        "strandLengthM": 3.7,
+        "partTriangles": 30296,
+        "strandTriangles": 44700,
+        "ms.envelope": 15,
+        "ms.strands": 21,
+        "ms.coils": 22,
+        "ms.garnish": 45,
+        "ms.zbuffer": 95,
+        "ms.weights": 157,
+        "ms.edge": 13,
+        "ms.hidden": 2,
+        "ms": 381
+      }
+    }
+  }
+}
