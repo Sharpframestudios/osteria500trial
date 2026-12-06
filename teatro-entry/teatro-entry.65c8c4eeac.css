@@ -264,8 +264,10 @@ html.calm .tv-foot { display: none; }
 html.calm .tv-stage.is-wait .tv-open__t { animation: none; opacity: 0.6; }
 html.calm .tv-stage.is-roll .tv-layer { transform: none; transition: opacity 0.3s ease; }
 html.calm .tv-stage.is-roll .tv-over, html.calm .tv-stage.is-roll .tv-over__in { animation: none; }
-html.tv-lock { overflow: hidden !important; scrollbar-gutter: stable; overscroll-behavior: none; }
-html.tv-lock body { overflow: hidden !important; overscroll-behavior: none; }
+html.tv-lock { overscroll-behavior: none; }
+html.tv-lock body { overscroll-behavior: none; }
+html.tv-lock:not(.tv-lock-hh) { overflow: hidden !important; scrollbar-gutter: stable; }
+html.tv-lock:not(.tv-lock-hh) body { overflow: hidden !important; }
 html.tv-lock .tv { z-index: 2147483000 !important; }
 .tv-stage-spacer { display: block; height: var(--tv-vh); }
 .tv-stage.is-fixed { position: fixed !important; left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto; z-index: 2147483000; overscroll-behavior: none; }

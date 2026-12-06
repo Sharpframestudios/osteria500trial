@@ -69,11 +69,11 @@
     <link rel="preload" as="font" type="font/woff2" href="app/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2" crossorigin media="(min-width: 700px)" />
     <script type="speculationrules">{"prerender":[{"where":{"and":[{"selector_matches":"header a[href], .drawer a[href], footer a[href]"},{"href_matches":"/*"},{"not":{"selector_matches":"a[href^=\"#\"], a[target=\"_blank\"], a[download], a[aria-current]"}}]},"eagerness":"moderate"}]}</script>
     <script>(function(){if(HTMLScriptElement.supports&&HTMLScriptElement.supports('speculationrules'))return;var c=navigator.connection;if(c&&c.saveData)return;var seen={},here=location.href.split('#')[0],home=new URL("./",location.href).href;function warm(e){var t=e.target,a=t&&t.closest?t.closest("header a[href], .drawer a[href], footer a[href]"):null;if(!a||a.target==='_blank'||a.hasAttribute('download')||a.origin!==location.origin)return;var u=a.href.split('#')[0];if(u===here||seen[u])return;seen[u]=1;fetch(u,{credentials:'same-origin',priority:'low'}).then(function(r){return r.ok&&u!==home?r.text():''}).then(function(h){if(!h)return;var d=new DOMParser().parseFromString(h,'text/html');d.querySelectorAll('link[rel=preload][as=image],link[rel=modulepreload],script[type=module][src]').forEach(function(n){var l=document.createElement('link');if(n.getAttribute('as')==='image'){var m=n.getAttribute('media');if(m&&!matchMedia(m).matches)return;l.rel='preload';l.as='image';if(n.getAttribute('type'))l.type=n.getAttribute('type');l.setAttribute('imagesizes',n.getAttribute('imagesizes')||'');l.setAttribute('imagesrcset',(n.getAttribute('imagesrcset')||'').replace(/(^|,\s*)(\S+)/g,function(x,s,p){return s+new URL(p,u).href}))}else{l.rel='modulepreload';l.href=new URL(n.getAttribute('src')||n.getAttribute('href'),u).href}document.head.appendChild(l)})}).catch(function(){})}addEventListener('pointerenter',warm,true);addEventListener('touchstart',warm,{capture:true,passive:true})})();</script>
-    <script type="module" crossorigin src="./app/index-Bl66hNWW.js"></script>
+    <script type="module" crossorigin src="./app/index-BpyDicO7.js"></script>
     <link rel="modulepreload" crossorigin href="./app/types-CN7pFnVp.js">
     <link rel="modulepreload" crossorigin href="./app/SiteHeader-h2DI3pzc.js">
-    <link rel="modulepreload" crossorigin href="./app/preload-helper-CzM1Q3Wf.js">
-    <link rel="modulepreload" crossorigin href="./app/nav-CuziLX_P.js">
+    <link rel="modulepreload" crossorigin href="./app/preload-helper-DRVLn2-1.js">
+    <link rel="modulepreload" crossorigin href="./app/nav-eJEKlQ6R.js">
     <link rel="preload" as="image" href="assets/cutouts/fiat500-hero-p4198-1280.avif" type="image/avif" media="(max-width:699.98px) and (aspect-ratio < 44094/100000)" fetchpriority="high" />
     <link rel="preload" as="image" href="assets/cutouts/fiat500-hero-p4621-1280.avif" type="image/avif" media="(max-width:699.98px) and (min-aspect-ratio:44094/100000) and (aspect-ratio < 48266/100000)" fetchpriority="high" />
     <link rel="preload" as="image" href="assets/cutouts/fiat500-hero-p5032-1280.avif" type="image/avif" media="(max-width:699.98px) and (min-aspect-ratio:48266/100000) and (aspect-ratio < 52434/100000)" fetchpriority="high" />
@@ -135,23 +135,23 @@
     <link rel="preload" as="image" href="assets/cutouts/fiat500-hero-l35556-1280.avif" type="image/avif" media="(min-width:700px) and (min-aspect-ratio:346396/100000) and (aspect-ratio < 367751/100000)" fetchpriority="high" />
     <link rel="preload" as="image" href="assets/cutouts/fiat500-hero-l37995-1280.avif" type="image/avif" media="(min-width:700px) and (min-aspect-ratio:367751/100000)" fetchpriority="high" />
     <link rel="stylesheet" crossorigin href="./app/EditorialChapter-BSJdjr6k.css" media="print" onload="this.media='all'" data-lazy-sheet />
-    <link rel="stylesheet" crossorigin href="./app/Sections-7h9qU3mk.css" media="print" onload="this.media='all'" data-lazy-sheet />
-    <noscript><link rel="stylesheet" href="./app/Sections-7h9qU3mk.css" /></noscript>
-    <link rel="stylesheet" crossorigin href="./app/index-BVroWetm.css">
+    <link rel="stylesheet" crossorigin href="./app/Sections-B8DM3Ysz.css" media="print" onload="this.media='all'" data-lazy-sheet />
+    <noscript><link rel="stylesheet" href="./app/Sections-B8DM3Ysz.css" /></noscript>
+    <link rel="stylesheet" crossorigin href="./app/index-DR5bDiTV.css">
     <link rel="stylesheet" crossorigin href="./app/poster-car-phone-8585e978.css" media="(max-width: 699.98px)" />
     <link rel="stylesheet" crossorigin href="./app/poster-car-wide-0d8c8cd0.css" media="(min-width: 700px)" />
     <link rel="stylesheet" crossorigin href="./app/late-J4XhWzgU.css" media="print" onload="this.media='all'" data-lazy-sheet />
     <noscript><link rel="stylesheet" href="./app/late-J4XhWzgU.css" /></noscript>
-    <link rel="stylesheet" crossorigin href="./app/last-BxBrPSMV.css" />
+    <link rel="stylesheet" crossorigin href="./app/last-Bv-cNyVx.css" />
     <!--teatro-->
     <script data-teatro-hold>(function(w){"use strict";if(w.TEATRO_HOLD)return;var raf=w.requestAnimationFrame,caf=w.cancelAnimationFrame,st=w.setTimeout,ct=w.clearTimeout,ci=w.clearInterval;if(!raf)return;var on=false,seq=0,rq=[],tq=[],real={};var drop=function(q,id){for(var i=0;i<q.length;i++)if(q[i][0]===id){q.splice(i,1);return true}return false};w.requestAnimationFrame=function(cb){if(!on)return raf.call(w,cb);var id=-++seq;rq.push([id,cb]);return id};w.cancelAnimationFrame=function(id){if(!(id<0))return caf.call(w,id);if(!drop(rq,id)&&real[id]){caf.call(w,real[id][1]);delete real[id]}};w.setTimeout=function(cb){if(!on||typeof cb!=="function")return st.apply(w,arguments);var id=-++seq;tq.push([id,[].slice.call(arguments)]);return id};var clear=function(native){return function(id){if(!(id<0))return native.call(w,id);if(!drop(tq,id)&&real[id]){ct.call(w,real[id][1]);delete real[id]}}};w.clearTimeout=clear(ct);w.clearInterval=clear(ci);var alive=function(){if(on)raf.call(w,alive)};w.TEATRO_HOLD=function(v){v=!!v;if(v===on)return;on=v;if(on){real={};raf.call(w,alive);return}var a=rq,b=tq;rq=[];tq=[];a.forEach(function(x){real[x[0]]=["r",raf.call(w,x[1])]});b.forEach(function(x){real[x[0]]=["t",st.apply(w,x[1])]})};w.TEATRO_HOLD.parked=function(){return{frames:rq.length,timers:tq.length}};w.TEATRO_HOLD.setTimeout=function(){return st.apply(w,arguments)};w.TEATRO_HOLD.clearTimeout=function(id){return ct.call(w,id)}})(window);</script>
     <script>document.documentElement.classList.add('tj-on')</script>
     <style data-teatro-first>html.tj-on .atlas-latest { display: none !important; }html.tj-on .o5-stage--chapters .o5-ch--wine { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }html.tj-on.calm .o5-stage--chapters .o5-ch--wine, html.tj-on.no-webgl .o5-stage--chapters .o5-ch--wine { display: none !important; }html.tj-on:not(.calm) .o5-stage--chapters { height: calc(var(--o5-vh, 100vh) * (var(--o5-stage-q, 2.7) + 4.15)) !important; }</style>
-    <link rel="stylesheet" href="teatro-entry/teatro-entry.ab9137e495.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="teatro-entry/teatro-entry.65c8c4eeac.css" media="print" onload="this.media='all'">
     <script src="teatro-entry/teatro-entry.config.847c2d964a.js" defer onerror="document.documentElement.classList.remove('tj-on')"></script>
-    <script src="teatro-entry/teatro-entry.ea5ce36816.js" defer onerror="document.documentElement.classList.remove('tj-on')"></script>
+    <script src="teatro-entry/teatro-entry.d713f93e80.js" defer onerror="document.documentElement.classList.remove('tj-on')"></script>
     <!--/teatro-->
-  <meta name="o5-later" content="./app/EditorialChapter-CypATcBP.js ./app/Sections-Ca0nL1OI.js ./app/Handwriting-Cuv-2zyk.js">
+  <meta name="o5-later" content="./app/EditorialChapter-DDS4IVbs.js ./app/Sections-nP6fI8a4.js ./app/Handwriting-Cuv-2zyk.js">
   </head>
   <body>
     <canvas id="stage-canvas" aria-hidden="true" tabindex="-1"></canvas>
